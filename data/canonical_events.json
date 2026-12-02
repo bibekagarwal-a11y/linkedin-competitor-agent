@@ -1867,6 +1867,32 @@
     "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
   },
   {
+    "event_id": "ff04abdc9a73cfe03a37",
+    "company": "Volue",
+    "event_type": "general_update",
+    "headline": "24/7 PowerOps-as-a-service",
+    "canonical_url": "https://www.volue.com/products-and-services/24-7-powerops-as-a-service",
+    "published_at": null,
+    "importance_score": 6,
+    "coverage_count": 1,
+    "sources": [
+      "press:volue.com"
+    ],
+    "supporting_items": [
+      {
+        "title": "24/7 PowerOps-as-a-service",
+        "url": "https://www.volue.com/products-and-services/24-7-powerops-as-a-service",
+        "source_type": "press",
+        "source_name": "volue.com",
+        "published_at": null
+      }
+    ],
+    "summary_basis": [
+      "24/7 PowerOps-as-a-service"
+    ],
+    "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
+  },
+  {
     "event_id": "9764f788de9dfc2da17f",
     "company": "Volue",
     "event_type": "general_update",
@@ -2397,6 +2423,214 @@
     ],
     "summary_basis": [
       "Why explaining a price move takes longer than making the trade"
+    ],
+    "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
+  },
+  {
+    "event_id": "44cd45ff3cfb3ac21580",
+    "company": "Volue",
+    "event_type": "general_update",
+    "headline": "Mid-Long-Term Market Analysis",
+    "canonical_url": "https://www.volue.com/products-and-services/mid-long-term-market-analysis",
+    "published_at": null,
+    "importance_score": 5,
+    "coverage_count": 1,
+    "sources": [
+      "press:volue.com"
+    ],
+    "supporting_items": [
+      {
+        "title": "Mid-Long-Term Market Analysis",
+        "url": "https://www.volue.com/products-and-services/mid-long-term-market-analysis",
+        "source_type": "press",
+        "source_name": "volue.com",
+        "published_at": null
+      }
+    ],
+    "summary_basis": [
+      "Mid-Long-Term Market Analysis"
+    ],
+    "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
+  },
+  {
+    "event_id": "181075c288ff2634aad7",
+    "company": "Volue",
+    "event_type": "general_update",
+    "headline": "Production & Consumption Forecasts",
+    "canonical_url": "https://www.volue.com/products-and-services/production-consumption-forecasts",
+    "published_at": null,
+    "importance_score": 5,
+    "coverage_count": 1,
+    "sources": [
+      "press:volue.com"
+    ],
+    "supporting_items": [
+      {
+        "title": "Production & Consumption Forecasts",
+        "url": "https://www.volue.com/products-and-services/production-consumption-forecasts",
+        "source_type": "press",
+        "source_name": "volue.com",
+        "published_at": null
+      }
+    ],
+    "summary_basis": [
+      "Production & Consumption Forecasts"
+    ],
+    "why_it_matters": "This appears directly relevant to the product and market themes you are tracking."
+  },
+  {
+    "event_id": "34a91e6360af933b79ca",
+    "company": "Volue",
+    "event_type": "general_update",
+    "headline": "AuctionTrader (Auction Bidding)",
+    "canonical_url": "https://www.volue.com/products-and-services/auctiontrader-auction-bidding",
+    "published_at": null,
+    "importance_score": 5,
+    "coverage_count": 1,
+    "sources": [
+      "press:volue.com"
+    ],
+    "supporting_items": [
+      {
+        "title": "AuctionTrader (Auction Bidding)",
+        "url": "https://www.volue.com/products-and-services/auctiontrader-auction-bidding",
+        "source_type": "press",
+        "source_name": "volue.com",
+        "published_at": null
+      }
+    ],
+    "summary_basis": [
+      "AuctionTrader (Auction Bidding)"
+    ],
+    "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
+  },
+  {
+    "event_id": "ff17dc5e7f7b165c5bec",
+    "company": "Volue",
+    "event_type": "general_update",
+    "headline": "AncillaryTrader (Ancitra)",
+    "canonical_url": "https://www.volue.com/products-and-services/ancillarytrader-ancitra",
+    "published_at": null,
+    "importance_score": 5,
+    "coverage_count": 1,
+    "sources": [
+      "press:volue.com"
+    ],
+    "supporting_items": [
+      {
+        "title": "AncillaryTrader (Ancitra)",
+        "url": "https://www.volue.com/products-and-services/ancillarytrader-ancitra",
+        "source_type": "press",
+        "source_name": "volue.com",
+        "published_at": null
+      }
+    ],
+    "summary_basis": [
+      "AncillaryTrader (Ancitra)"
+    ],
+    "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
+  },
+  {
+    "event_id": "dddc466b5a1c03aca4af",
+    "company": "Volue",
+    "event_type": "general_update",
+    "headline": "Market Communicator GB (Quorum)",
+    "canonical_url": "https://www.volue.com/products-and-services/market-communication-gb-quorum",
+    "published_at": null,
+    "importance_score": 5,
+    "coverage_count": 1,
+    "sources": [
+      "press:volue.com"
+    ],
+    "supporting_items": [
+      {
+        "title": "Market Communicator GB (Quorum)",
+        "url": "https://www.volue.com/products-and-services/market-communication-gb-quorum",
+        "source_type": "press",
+        "source_name": "volue.com",
+        "published_at": null
+      }
+    ],
+    "summary_basis": [
+      "Market Communicator GB (Quorum)"
+    ],
+    "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
+  },
+  {
+    "event_id": "c82a3f7f8cc0c6a4f4e5",
+    "company": "Volue",
+    "event_type": "general_update",
+    "headline": "Market Communication-as-a-service",
+    "canonical_url": "https://www.volue.com/products-and-services/market-communications-as-a-service",
+    "published_at": null,
+    "importance_score": 5,
+    "coverage_count": 1,
+    "sources": [
+      "press:volue.com"
+    ],
+    "supporting_items": [
+      {
+        "title": "Market Communication-as-a-service",
+        "url": "https://www.volue.com/products-and-services/market-communications-as-a-service",
+        "source_type": "press",
+        "source_name": "volue.com",
+        "published_at": null
+      }
+    ],
+    "summary_basis": [
+      "Market Communication-as-a-service"
+    ],
+    "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
+  },
+  {
+    "event_id": "c1b216e92b57efebb2c1",
+    "company": "Volue",
+    "event_type": "general_update",
+    "headline": "Optimization-as-a-service",
+    "canonical_url": "https://www.volue.com/products-and-services/optimization-as-a-service",
+    "published_at": null,
+    "importance_score": 5,
+    "coverage_count": 1,
+    "sources": [
+      "press:volue.com"
+    ],
+    "supporting_items": [
+      {
+        "title": "Optimization-as-a-service",
+        "url": "https://www.volue.com/products-and-services/optimization-as-a-service",
+        "source_type": "press",
+        "source_name": "volue.com",
+        "published_at": null
+      }
+    ],
+    "summary_basis": [
+      "Optimization-as-a-service"
+    ],
+    "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
+  },
+  {
+    "event_id": "48312daabbc46e0bf146",
+    "company": "Volue",
+    "event_type": "general_update",
+    "headline": "Network Information & Operations (NETBAS Core)",
+    "canonical_url": "https://www.volue.com/products-and-services/network-information-and-operations",
+    "published_at": null,
+    "importance_score": 5,
+    "coverage_count": 1,
+    "sources": [
+      "press:volue.com"
+    ],
+    "supporting_items": [
+      {
+        "title": "Network Information & Operations (NETBAS Core)",
+        "url": "https://www.volue.com/products-and-services/network-information-and-operations",
+        "source_type": "press",
+        "source_name": "volue.com",
+        "published_at": null
+      }
+    ],
+    "summary_basis": [
+      "Network Information & Operations (NETBAS Core)"
     ],
     "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
   },
