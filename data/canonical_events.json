@@ -1529,6 +1529,40 @@
     "why_it_matters": "This appears directly relevant to the product and market themes you are tracking."
   },
   {
+    "event_id": "9764f788de9dfc2da17f",
+    "company": "Volue",
+    "event_type": "general_update",
+    "headline": "TA Associates invests in PE-backed Volue - pehub.com",
+    "canonical_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZczNJV2FKQ1pnQUNnUlNiM21ySmFEN1hnR3NhT3pfRUU0eHkwLTBZOEhfOTFGVmNXbnAtcTZESEN2X3F5ekFCOGxaRDJidFhXXy1ycnRvQTlfRW9BdnpoQktCb1RVNktCM0JTWExwWUY?oc=5",
+    "published_at": "2026-02-13T08:00:00+00:00",
+    "importance_score": 6,
+    "coverage_count": 2,
+    "sources": [
+      "news:news.google.com"
+    ],
+    "supporting_items": [
+      {
+        "title": "TA Associates invests in PE-backed Volue - pehub.com",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZczNJV2FKQ1pnQUNnUlNiM21ySmFEN1hnR3NhT3pfRUU0eHkwLTBZOEhfOTFGVmNXbnAtcTZESEN2X3F5ekFCOGxaRDJidFhXXy1ycnRvQTlfRW9BdnpoQktCb1RVNktCM0JTWExwWUY?oc=5",
+        "source_type": "news",
+        "source_name": "news.google.com",
+        "published_at": "2026-02-13T08:00:00+00:00"
+      },
+      {
+        "title": "TA Associates invests in PE-backed Volue - PEI Private Equity",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYTJjZW1aQTlGOWFEdXZnb0tkWEVkME1iaS1aOVVicjlsSXhWMHVGcGVudWNfOUtNVXN3djdxWjhBTkd0QVl5RktVV2g0QjJIaXFuSVlGUGdGRnB2THVkZklzbU84RHJUWGI0Y2tNWHFkZk03M0NMeGRORl91RHRqcmNZMHNtaW80UF9qbQ?oc=5",
+        "source_type": "news",
+        "source_name": "news.google.com",
+        "published_at": "2026-11-17T21:30:32+00:00"
+      }
+    ],
+    "summary_basis": [
+      "TA Associates invests in PE-backed Volue - pehub.com",
+      "TA Associates invests in PE-backed Volue - PEI Private Equity"
+    ],
+    "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
+  },
+  {
     "event_id": "ea9600abce1f6273326d",
     "company": "Volue",
     "event_type": "general_update",
@@ -1889,32 +1923,6 @@
     ],
     "summary_basis": [
       "24/7 PowerOps-as-a-service"
-    ],
-    "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
-  },
-  {
-    "event_id": "9764f788de9dfc2da17f",
-    "company": "Volue",
-    "event_type": "general_update",
-    "headline": "TA Associates invests in PE-backed Volue - pehub.com",
-    "canonical_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZczNJV2FKQ1pnQUNnUlNiM21ySmFEN1hnR3NhT3pfRUU0eHkwLTBZOEhfOTFGVmNXbnAtcTZESEN2X3F5ekFCOGxaRDJidFhXXy1ycnRvQTlfRW9BdnpoQktCb1RVNktCM0JTWExwWUY?oc=5",
-    "published_at": "2026-02-13T08:00:00+00:00",
-    "importance_score": 6,
-    "coverage_count": 1,
-    "sources": [
-      "news:news.google.com"
-    ],
-    "supporting_items": [
-      {
-        "title": "TA Associates invests in PE-backed Volue - pehub.com",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZczNJV2FKQ1pnQUNnUlNiM21ySmFEN1hnR3NhT3pfRUU0eHkwLTBZOEhfOTFGVmNXbnAtcTZESEN2X3F5ekFCOGxaRDJidFhXXy1ycnRvQTlfRW9BdnpoQktCb1RVNktCM0JTWExwWUY?oc=5",
-        "source_type": "news",
-        "source_name": "news.google.com",
-        "published_at": "2026-02-13T08:00:00+00:00"
-      }
-    ],
-    "summary_basis": [
-      "TA Associates invests in PE-backed Volue - pehub.com"
     ],
     "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
   },
@@ -2631,6 +2639,32 @@
     ],
     "summary_basis": [
       "Network Information & Operations (NETBAS Core)"
+    ],
+    "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
+  },
+  {
+    "event_id": "ae2808fe750257ef6892",
+    "company": "Volue",
+    "event_type": "general_update",
+    "headline": "What happens when the person who built your data pipeline leaves?",
+    "canonical_url": "https://www.volue.com/news/replace-legacy-data-pipelines-energy",
+    "published_at": null,
+    "importance_score": 5,
+    "coverage_count": 1,
+    "sources": [
+      "press:volue.com"
+    ],
+    "supporting_items": [
+      {
+        "title": "What happens when the person who built your data pipeline leaves?",
+        "url": "https://www.volue.com/news/replace-legacy-data-pipelines-energy",
+        "source_type": "press",
+        "source_name": "volue.com",
+        "published_at": null
+      }
+    ],
+    "summary_basis": [
+      "What happens when the person who built your data pipeline leaves?"
     ],
     "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
   },
