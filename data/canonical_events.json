@@ -2669,6 +2669,32 @@
     "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
   },
   {
+    "event_id": "f69054ac8f3dc54666a4",
+    "company": "Volue",
+    "event_type": "general_update",
+    "headline": "Europe's Hydro Balance Starts Winter 2026/27 With an 18 TWh Nordic Gap",
+    "canonical_url": "https://www.volue.com/news/europes-hydro-balance-starts-winter-202627-with-an-18-twh-nordic-gap",
+    "published_at": null,
+    "importance_score": 5,
+    "coverage_count": 1,
+    "sources": [
+      "press:volue.com"
+    ],
+    "supporting_items": [
+      {
+        "title": "Europe's Hydro Balance Starts Winter 2026/27 With an 18 TWh Nordic Gap",
+        "url": "https://www.volue.com/news/europes-hydro-balance-starts-winter-202627-with-an-18-twh-nordic-gap",
+        "source_type": "press",
+        "source_name": "volue.com",
+        "published_at": null
+      }
+    ],
+    "summary_basis": [
+      "Europe's Hydro Balance Starts Winter 2026/27 With an 18 TWh Nordic Gap"
+    ],
+    "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
+  },
+  {
     "event_id": "ba3fa138557e4dd36c45",
     "company": "GMSL",
     "event_type": "funding_mna",
