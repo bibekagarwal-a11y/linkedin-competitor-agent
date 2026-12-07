@@ -1,6 +1,6 @@
 # Weekly Competitor Intelligence
 
-Week ending 2026-11-30
+Week ending 2026-12-07
 
 No high-signal competitor events were found in the last 7 days.
 
