@@ -447,6 +447,32 @@
     "why_it_matters": "This appears directly relevant to the product and market themes you are tracking."
   },
   {
+    "event_id": "3fe8584fbb4e2adb2aa9",
+    "company": "Volue",
+    "event_type": "partnership",
+    "headline": "EDF and Volue mark milestone in SaaS partnership",
+    "canonical_url": "https://www.volue.com/news/edf-and-volue-mark-milestone-in-saas-partnership",
+    "published_at": null,
+    "importance_score": 12,
+    "coverage_count": 1,
+    "sources": [
+      "press:volue.com"
+    ],
+    "supporting_items": [
+      {
+        "title": "EDF and Volue mark milestone in SaaS partnership",
+        "url": "https://www.volue.com/news/edf-and-volue-mark-milestone-in-saas-partnership",
+        "source_type": "press",
+        "source_name": "volue.com",
+        "published_at": null
+      }
+    ],
+    "summary_basis": [
+      "EDF and Volue mark milestone in SaaS partnership"
+    ],
+    "why_it_matters": "This may expand distribution, data access, or implementation reach, which can strengthen go-to-market execution."
+  },
+  {
     "event_id": "896f89d7ef36a0082af5",
     "company": "Volue",
     "event_type": "general_update",
@@ -2719,6 +2745,32 @@
       "What happens to your operational record when someone else runs the control room?"
     ],
     "why_it_matters": "This appears notable enough to track and may matter if repeated across multiple weeks or sources."
+  },
+  {
+    "event_id": "f217a89e7a4b6541aafc",
+    "company": "Volue",
+    "event_type": "thought_leadership",
+    "headline": "From market trends to grid reality: Key learnings from the Digital DSO webinar",
+    "canonical_url": "https://www.volue.com/news/digital-dso-webinar-key-learnings",
+    "published_at": null,
+    "importance_score": 5,
+    "coverage_count": 1,
+    "sources": [
+      "press:volue.com"
+    ],
+    "supporting_items": [
+      {
+        "title": "From market trends to grid reality: Key learnings from the Digital DSO webinar",
+        "url": "https://www.volue.com/news/digital-dso-webinar-key-learnings",
+        "source_type": "press",
+        "source_name": "volue.com",
+        "published_at": null
+      }
+    ],
+    "summary_basis": [
+      "From market trends to grid reality: Key learnings from the Digital DSO webinar"
+    ],
+    "why_it_matters": "Repeated messaging here can reveal positioning, category creation efforts, or demand-gen themes."
   },
   {
     "event_id": "ba3fa138557e4dd36c45",
