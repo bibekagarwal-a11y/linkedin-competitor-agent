@@ -1023,6 +1023,32 @@
     "why_it_matters": "This can signal fresh capital, ownership change, or a strategic push that may affect product investment and market positioning."
   },
   {
+    "event_id": "3af7ce720b247a25313b",
+    "company": "GMSL",
+    "event_type": "funding_mna",
+    "headline": "Energy One (ASX:EOL) Extends Energy Market Operations Following Gas Management Services Acquisition - Kalkine",
+    "canonical_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY05GSmVsWk84SmJoVXFLbzgxX1Uxdk1XQndGYndpaktaQ1RDU1FXcVpRT2JIQU56SEFuRlhleVhVZHhnVUNnVndhc050b3liNW1DOF9meFN1czBlZng4YmFxQ3RnR1Zab0hkcWYwQzVVeHhVRDVPek96UlU3WHhadHFpV0FFbVk2RTZSUGoyYkFxaUw4ZnRSMWtLcVRnd2dwanJfZFRUWTIzcl9KdGpXeEFwSXVRRk1oWnJIZFMyaDdLcl9VQU5WaDUzdzlwbklCUGIwQlpzYlBtZy1fNWc?oc=5",
+    "published_at": "2026-12-30T09:35:00+00:00",
+    "importance_score": 10,
+    "coverage_count": 1,
+    "sources": [
+      "news:news.google.com"
+    ],
+    "supporting_items": [
+      {
+        "title": "Energy One (ASX:EOL) Extends Energy Market Operations Following Gas Management Services Acquisition - Kalkine",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY05GSmVsWk84SmJoVXFLbzgxX1Uxdk1XQndGYndpaktaQ1RDU1FXcVpRT2JIQU56SEFuRlhleVhVZHhnVUNnVndhc050b3liNW1DOF9meFN1czBlZng4YmFxQ3RnR1Zab0hkcWYwQzVVeHhVRDVPek96UlU3WHhadHFpV0FFbVk2RTZSUGoyYkFxaUw4ZnRSMWtLcVRnd2dwanJfZFRUWTIzcl9KdGpXeEFwSXVRRk1oWnJIZFMyaDdLcl9VQU5WaDUzdzlwbklCUGIwQlpzYlBtZy1fNWc?oc=5",
+        "source_type": "news",
+        "source_name": "news.google.com",
+        "published_at": "2026-12-30T09:35:00+00:00"
+      }
+    ],
+    "summary_basis": [
+      "Energy One (ASX:EOL) Extends Energy Market Operations Following Gas Management Services Acquisition - Kalkine"
+    ],
+    "why_it_matters": "This can signal fresh capital, ownership change, or a strategic push that may affect product investment and market positioning."
+  },
+  {
     "event_id": "128739a86e96136bf0bd",
     "company": "Volue",
     "event_type": "general_update",
